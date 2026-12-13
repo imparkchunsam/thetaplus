@@ -1,0 +1,112 @@
+<!doctype html>
+<!--
+  세타플러스 내려받기 안내 (출시 준비 7장). 웹앱과 같은 gh-pages에 함께 올라간다: https://imparkchunsam.github.io/thetaplus/download/
+  (Expo 웹 빌드가 public/을 그대로 복사한다 → npm run release:web). 커뮤니티 글에는 이 주소 하나만 건다.
+  다운로드 단추는 zc-releases의 최근 릴리스들에서 가장 새 .exe 설치 파일·.apk를 GitHub API로 찾아 가리킨다
+  (파일 이름에 버전이 들어 있어서). API를 못 읽으면 릴리스 목록 화면으로 간다.
+-->
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>THETAPLUS! 내려받기</title>
+    <meta name="description" content="플롯으로 AI와 함께 이야기를 쓰는 앱, THETAPLUS!" />
+    <meta name="theme-color" content="#0a0a0a" />
+    <link rel="icon" href="../favicon.ico" />
+    <style>
+      @font-face { font-family: 'Pretendard'; font-weight: 400; src: url('../fonts/Pretendard-Regular.woff2') format('woff2'); }
+      @font-face { font-family: 'Pretendard'; font-weight: 600; src: url('../fonts/Pretendard-SemiBold.woff2') format('woff2'); }
+      :root { --bg: #0a0a0a; --card: #1c1c1c; --text: #e0e0e0; --sub: rgba(255,255,255,.6); --line: rgba(255,255,255,.08); --primary: #f0f0f0; --primary-soft: #ffffff; --warn: #fdb022; }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Pretendard', system-ui, sans-serif; line-height: 1.6; }
+      main { max-width: 480px; margin: 0 auto; padding: 40px 16px 56px; }
+      h1 { font-size: 26px; font-weight: 600; margin: 0 0 8px; color: #fff; }
+      h2 { font-size: 17px; font-weight: 600; margin: 32px 0 12px; color: #fff; }
+      p { margin: 0 0 8px; }
+      .sub { color: var(--sub); font-size: 14px; }
+      .card { background: var(--card); border-radius: 12px; padding: 16px; margin-bottom: 12px; }
+      .btn { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; padding: 16px; margin-bottom: 10px; border-radius: 10px; text-decoration: none; color: #fff; background: var(--card); border: 1px solid var(--line); font-size: 16px; font-weight: 600; }
+      .btn.primary { background: var(--primary); border-color: var(--primary); color: #111111; }
+      .btn small { font-weight: 400; color: var(--sub); font-size: 13px; }
+      .btn.primary small { color: rgba(0,0,0,.65); }
+      ol { margin: 0; padding-left: 20px; font-size: 14px; }
+      li { margin-bottom: 6px; }
+      .warn { border-left: 3px solid var(--warn); }
+      footer { margin-top: 40px; font-size: 12px; color: rgba(255,255,255,.4); }
+      a { color: var(--primary-soft); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>THETAPLUS!</h1>
+      <p class="sub">인물과 세계가 담긴 플롯을 고르면, AI가 인물들을 연기하며 나와 함께 이야기를 이어 가는 앱이에요. 대화는 내 기기에만 저장되고, 앱이 내 API 키로 AI(Google 등)에 바로 요청해요. 무료로 쓸 수 있어요.</p>
+
+      <h2>설치하기</h2>
+      <a class="btn primary" href="../">웹에서 바로 쓰기 <small>설치 없이 · 아이폰도</small></a>
+      <a class="btn" id="apk" href="https://github.com/imparkchunsam/zc-releases/releases">안드로이드 APK <small id="apk-note">최신 버전</small></a>
+      <a class="btn" id="exe" href="https://github.com/imparkchunsam/zc-releases/releases">PC (Windows) <small id="exe-note">최신 버전</small></a>
+
+      <div class="card warn">
+        <p><strong>만 18세 이상만 쓸 수 있어요.</strong></p>
+        <p class="sub">앱이 쓰는 Google Gemini API의 약관 때문이에요. 무료 키로 보낸 대화는 Google이 서비스 개선(AI 학습)에 쓸 수 있으니, 남에게 보이면 안 되는 개인 정보는 적지 마세요.</p>
+      </div>
+
+      <h2>설치 방법</h2>
+      <div class="card">
+        <p><strong>안드로이드</strong></p>
+        <ol>
+          <li>[안드로이드 APK]를 눌러 파일을 받아요.</li>
+          <li>받은 파일을 열면 "출처를 알 수 없는 앱" 안내가 떠요. [설정]에서 지금 쓰는 브라우저(또는 파일 앱)의 <em>이 출처 허용</em>을 켜요.</li>
+          <li>돌아와서 [설치]를 눌러요. 플레이 프로텍트 경고가 뜨면 [무시하고 설치]를 눌러요 (플레이스토어 앱이 아니라서 떠요).</li>
+        </ol>
+      </div>
+      <div class="card">
+        <p><strong>PC (Windows)</strong></p>
+        <ol>
+          <li>[PC (Windows)]를 눌러 설치 파일을 받아 실행해요.</li>
+          <li>"Windows의 PC 보호" 창이 뜨면 [추가 정보] → [실행]을 눌러요 (서명 인증서가 없어서 떠요).</li>
+          <li>설치가 끝나면 시작 메뉴의 thetaplus로 열어요. 새 버전은 앱이 알려 줘요.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <p><strong>아이폰</strong></p>
+        <ol>
+          <li>Safari로 [웹에서 바로 쓰기]를 열어요.</li>
+          <li>아래 공유 단추 → [홈 화면에 추가]를 누르면 앱처럼 쓸 수 있어요.</li>
+        </ol>
+      </div>
+
+      <h2>처음 켜면</h2>
+      <p class="sub">앱이 차례로 안내해요: 18세 확인 → API 키 받기(무료, Google AI Studio) → 키 넣고 연결 시험 → 견본 플롯으로 시작.</p>
+
+      <footer>THETAPLUS!(시작 메뉴 이름 thetaplus)는 개인이 만든 비공식 앱이에요. 대화 내용은 우리 서버로 오지 않아요 (서버가 없어요).</footer>
+    </main>
+    <script>
+      // 가장 새 .apk·설치 .exe 찾기 (최근 릴리스 10개). 실패하면 릴리스 목록 링크 그대로
+      (async () => {
+        try {
+          const res = await fetch('https://api.github.com/repos/imparkchunsam/zc-releases/releases?per_page=10', { headers: { Accept: 'application/vnd.github+json' } });
+          if (!res.ok) return;
+          const releases = (await res.json()).filter((r) => !r.draft && !r.prerelease);
+          const find = (test) => {
+            for (const r of releases) {
+              const a = (r.assets || []).find((x) => test(x.name));
+              if (a) return { url: a.browser_download_url, version: r.tag_name, size: a.size };
+            }
+            return null;
+          };
+          const mb = (n) => (n / 1024 / 1024).toFixed(0) + 'MB';
+          const set = (id, hit) => {
+            if (!hit) return;
+            document.getElementById(id).href = hit.url;
+            document.getElementById(id + '-note').textContent = hit.version + ' · ' + mb(hit.size);
+          };
+          set('apk', find((n) => n.endsWith('.apk')));
+          set('exe', find((n) => n.endsWith('-setup.exe')));
+        } catch (e) {
+          // 릴리스 목록 링크 그대로
+        }
+      })();
+    </script>
+  </body>
+</html>

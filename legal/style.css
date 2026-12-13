@@ -1,0 +1,5 @@
+body{margin:0;background:#0a0a0a;color:#e8e8e8;font:16px/1.75 system-ui,'Pretendard',sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:24px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 8px}
+p,li{color:#cccccc}.muted{color:#969696;font-size:14px}
+a{color:#fff;text-decoration:underline}
